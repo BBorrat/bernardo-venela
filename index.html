@@ -28,6 +28,7 @@
       <nav class="nav-pill" aria-label="Navegación principal">
         <a href="#historia">Nuestra historia</a>
         <a href="#como-ayudar">Cómo ayudar</a>
+        <a href="#transparencia">Transparencia</a>
         <a href="#servicios">Servicios de Marketing</a>
       </nav>
 
@@ -56,13 +57,15 @@
     <div id="mobile-menu" class="mobile-menu-drawer hidden">
       <a href="#historia" class="mobile-link">Nuestra historia</a>
       <a href="#como-ayudar" class="mobile-link">Cómo ayudar</a>
+      <a href="#transparencia" class="mobile-link">Transparencia</a>
       <a href="#servicios" class="mobile-link">Servicios de Marketing</a>
       <div class="mobile-menu-cta">
-        <a 
-          href="https://paypal.me/bborrat" 
+        <a
+          href="https://paypal.me/bborrat"
           class="btn-mobile-contact"
-          target="_blank" 
-          rel="noopener noreferrer">
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           APORTAR POR PAYPAL
         </a>
       </div>
@@ -364,6 +367,308 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: RENDICIÓN DE CUENTAS Y TRANSPARENCIA -->
+    <section id="transparencia" class="section-padded section-border transparency-section">
+      <div class="container-md">
+        <div class="transparency-header">
+          <span class="eyebrow-badge eyebrow-teal">
+            Rendición de cuentas en tiempo real
+          </span>
+          <h2 class="transparency-title">
+            Transparencia: Cada aporte en acción por Venela
+          </h2>
+          <p class="transparency-lead">
+            Aquí registro cada donación recibida y cada gasto realizado. Todos los tickets, facturas y comprobantes de farmacia, insumos y alimentación están digitalizados y disponibles públicamente en Google Drive para que no quepa la menor duda de su destino.
+          </p>
+          <a
+            href="https://drive.google.com/drive/folders/1wE0W2Jwdwb9xxTQAGiRKrYvUOKEOrO14?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-drive-folder"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+            </svg>
+            <span>Ver carpeta pública con todos los tickets de compra en Google Drive</span>
+          </a>
+        </div>
+
+<!-- 3 TARJETAS DE RESUMEN FINANCIERO (US$ primero · $UY calculado a tasa 40) -->
+        <div class="transparency-kpis">
+          <article class="transparency-kpi-card" data-usd="680.98">
+            <span class="kpi-label">Total Recibido (Donaciones)</span>
+            <p class="kpi-values">
+              <span class="kpi-usd">US$ 680,98</span>
+              <span class="kpi-dot" aria-hidden="true">·</span>
+              <span class="kpi-uyu">$UY 27.239,20</span>
+            </p>
+            <p class="kpi-sub">Por transferencias y colectas</p>
+          </article>
+
+          <article class="transparency-kpi-card" data-usd="721">
+            <span class="kpi-label">Total Gastado (Gastos comprobados)</span>
+            <p class="kpi-values">
+              <span class="kpi-usd">US$ 721</span>
+              <span class="kpi-dot" aria-hidden="true">·</span>
+              <span class="kpi-uyu">$UY 28.840</span>
+            </p>
+            <p class="kpi-sub">Comprobantes digitalizados</p>
+          </article>
+
+          <article class="transparency-kpi-card" data-usd="171">
+            <span class="kpi-label">Saldo disponible</span>
+            <p class="kpi-values">
+              <span class="kpi-usd">US$ 171</span>
+              <span class="kpi-dot" aria-hidden="true">·</span>
+              <span class="kpi-uyu">$UY 6.840</span>
+            </p>
+            <p class="kpi-sub">Destinado a próximas medicinas y pañales</p>
+          </article>
+        </div>
+
+        <!-- TABLAS DOBLES EXPANDIBLES: ÚLTIMAS DONACIONES Y GASTOS REALIZADOS -->
+        <div class="transparency-tables-grid">
+<!-- Tarjeta izquierda expandible: Últimas Donaciones Recibidas -->
+          <article class="transparency-table-card transparency-accordion-card">
+            <button
+              type="button"
+              class="transparency-accordion-btn"
+              data-transparency-target="donations-panel"
+              aria-expanded="false"
+            >
+              <span class="transparency-table-title">Últimas Donaciones Recibidas</span>
+              <span class="transparency-accordion-meta">
+                <span class="transparency-accordion-hint">Ver historial</span>
+                <span class="cat-chevron-wrap" aria-hidden="true">
+                  <svg class="accordion-chevron" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </span>
+              </span>
+            </button>
+
+            <!-- Siempre visibles: últimos 4 ítems -->
+            <div class="transparency-table-wrap">
+              <table class="transparency-table transparency-table-donations">
+                <thead>
+                  <tr>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Bruto</th>
+                    <th scope="col">Comisión</th>
+                    <th scope="col">Neto</th>
+                    <th scope="col">Vía</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="col-date">06/12/26</td>
+                    <td class="col-amount-sub">US$ 51,79</td>
+                    <td class="col-fee">-US$ 3,10</td>
+                    <td class="col-amount">US$ 48,69</td>
+                    <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">30/11/26</td>
+                    <td class="col-amount-sub">US$ 19,00</td>
+                    <td class="col-fee">-US$ 1,33</td>
+                    <td class="col-amount">US$ 17,67</td>
+                    <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">30/11/26</td>
+                    <td class="col-amount-sub">US$ 250,00</td>
+                    <td class="col-fee">-US$ 13,80</td>
+                    <td class="col-amount">US$ 236,20</td>
+                    <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">29/11/26</td>
+                    <td class="col-amount-sub">US$ 100,00</td>
+                    <td class="col-fee">-US$ 5,70</td>
+                    <td class="col-amount">US$ 94,30</td>
+                    <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Panel expandible con el resto del historial -->
+            <div id="donations-panel" class="cat-panel transparency-extra-panel" aria-hidden="true" inert>
+              <div class="cat-panel-inner">
+                <div class="transparency-table-wrap transparency-extra-wrap">
+                  <table class="transparency-table transparency-table-donations">
+                    <tbody>
+                      <tr>
+                        <td class="col-date">27/11/26</td>
+                        <td class="col-amount-sub">US$ 100,97</td>
+                        <td class="col-fee">-US$ 5,75</td>
+                        <td class="col-amount">US$ 95,22</td>
+                        <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                      </tr>
+                      <tr>
+                        <td class="col-date">26/11/26</td>
+                        <td class="col-amount-sub">US$ 200,00</td>
+                        <td class="col-fee">-US$ 11,10</td>
+                        <td class="col-amount">US$ 188,90</td>
+                        <td class="col-channel"><span class="channel-badge">PayPal</span></td>
+                      </tr>                      
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="transparency-table-footer">
+              Mostrando los últimos 4 aportes ·
+              <a href="https://drive.google.com/drive/folders/1KB-ldZhz_360LKvrCp4-K9XRtHyL8yCF?usp=drive_link" target="_blank" rel="noopener noreferrer" class="transparency-inline-link">
+                Ver carpeta en Drive
+              </a>
+            </p>
+          </article>
+
+          <!-- Tarjeta derecha expandible: Gastos y Compras Realizadas -->
+          <article class="transparency-table-card transparency-accordion-card">
+            <button
+              type="button"
+              class="transparency-accordion-btn"
+              data-transparency-target="expenses-panel"
+              aria-expanded="false"
+            >
+              <span class="transparency-table-title">Gastos y Compras Realizadas</span>
+              <span class="transparency-accordion-meta">
+                <span class="transparency-accordion-hint">Ver más compras</span>
+                <span class="cat-chevron-wrap" aria-hidden="true">
+                  <svg class="accordion-chevron" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </span>
+              </span>
+            </button>
+
+            <!-- Siempre visibles: últimos 4 ítems -->
+            <div class="transparency-table-wrap">
+              <table class="transparency-table transparency-table-expenses">
+                <thead>
+                  <tr>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Categoría</th>
+                    <th scope="col">Descripción</th>
+                    <th scope="col">Monto</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="col-date">15 Oct</td>
+                    <td class="col-cat">Higiene</td>
+                    <td class="col-desc">
+                      <span>Farmacia Megalabs: Ferropolin + Medicación</span>
+                    </td>
+                    <td class="col-expense-cell">
+                      <span class="col-amount">$U 2.150</span>
+                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket #034
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">13 Oct</td>
+                    <td class="col-cat">Medicinas</td>
+                    <td class="col-desc">
+                      <span>Pañales Plenitud XG x3 packs (Farmacia)</span>
+                    </td>
+                    <td class="col-expense-cell">
+                      <span class="col-amount">$U 2.890</span>
+                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket #032
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">11 Oct</td>
+                    <td class="col-cat">Alimentación</td>
+                    <td class="col-desc">
+                      <span>Alimentación dieta blanda (Supermercado)</span>
+                    </td>
+                    <td class="col-expense-cell">
+                      <span class="col-amount">$U 1.420</span>
+                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket #029
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-date">09 Oct</td>
+                    <td class="col-cat">Higiene</td>
+                    <td class="col-desc">
+                      <span>Apósitos Seni Lady Plus x2</span>
+                    </td>
+                    <td class="col-expense-cell">
+                      <span class="col-amount">$U 1.180</span>
+                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket #026
+                      </a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Panel expandible con compras anteriores -->
+            <div id="expenses-panel" class="cat-panel transparency-extra-panel" aria-hidden="true" inert>
+              <div class="cat-panel-inner">
+                <div class="transparency-table-wrap transparency-extra-wrap">
+                  <table class="transparency-table transparency-table-expenses">
+                    <tbody>
+                      <tr>
+                        <td class="col-date">07 Oct</td>
+                        <td class="col-cat">Alimentación</td>
+                        <td class="col-desc">
+                          <span>Leche 0 lactosa, yogur y frutas blandas</span>
+                        </td>
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$U 960</span>
+                          <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket #024
+                          </a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-date">04 Oct</td>
+                        <td class="col-cat">Medicinas</td>
+                        <td class="col-desc">
+                          <span>Levotiroxina + Esomeprazol (Farmacia)</span>
+                        </td>
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$U 1.540</span>
+                          <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket #021
+                          </a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <p class="transparency-table-footer">
+              Mostrando los últimos 4 gastos · Total comprobantes cargados: 42 facturas
+            </p>
+          </article>
+        </div>
+
+        <!-- NOTA DE INTEGRIDAD -->
+        <aside class="transparency-integrity-note" aria-label="Nota de integridad">
+          <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd" />
+          </svg>
+          <p>
+            <strong>Nota de integridad:</strong> Todos los insumos comprados son estrictamente para el cuidado, alimentación especial y tratamientos de Venela. Los comprobantes están vinculados por fecha, comercio y número de lote con la carpeta pública.
+          </p>
+        </aside>
       </div>
     </section>
 
@@ -1036,6 +1341,9 @@
         ".ways-grid .way-card",
         ".story-blocks .story-block",
         ".other-ways-grid .dashed-card",
+        ".transparency-kpi-card",
+        ".transparency-table-card",
+        ".transparency-integrity-note",
         ".services-grid .service-card",
         ".section-cta .cta-box",
       ];
@@ -1076,9 +1384,67 @@
       targets.forEach((el) => observer.observe(el));
     }
 
+    // Cálculo automático de US$ a $UY en las tarjetas KPI de Transparencia (1 US$ = 40 $UY)
+    const TASA_CAMBIO_TRANSPARENCIA = 40;
+
+    function formatAmountUY(value) {
+      const hasDecimals = Math.abs(value % 1) > 0.001;
+      return value.toLocaleString("es-UY", {
+        minimumFractionDigits: hasDecimals ? 2 : 0,
+        maximumFractionDigits: 2,
+      });
+    }
+
+    function renderTransparencyKPIs() {
+      document.querySelectorAll(".transparency-kpi-card[data-usd]").forEach((card) => {
+        const usd = Number(card.getAttribute("data-usd"));
+        if (!Number.isFinite(usd)) return;
+
+        const uyu = usd * TASA_CAMBIO_TRANSPARENCIA;
+        const usdEl = card.querySelector(".kpi-usd");
+        const uyuEl = card.querySelector(".kpi-uyu");
+
+        if (usdEl) usdEl.textContent = `US$ ${formatAmountUY(usd)}`;
+        if (uyuEl) uyuEl.textContent = `$UY ${formatAmountUY(uyu)}`;
+      });
+    }
+
+    renderTransparencyKPIs();
+
     // Render inicial
     renderCategoryCards();
     initScrollReveal();
+
+    // Acordeones expandibles en Transparencia (Últimas Donaciones y Gastos Realizados)
+    document.querySelectorAll(".transparency-accordion-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-transparency-target");
+        const panel = document.getElementById(targetId);
+        const chevron = btn.querySelector(".accordion-chevron");
+        const hint = btn.querySelector(".transparency-accordion-hint");
+        if (!panel) return;
+
+        const isOpen = panel.classList.contains("is-open");
+
+        if (!isOpen) {
+          panel.classList.add("is-open");
+          panel.setAttribute("aria-hidden", "false");
+          panel.inert = false;
+          btn.setAttribute("aria-expanded", "true");
+          if (chevron) chevron.classList.add("is-open");
+          if (hint) hint.textContent = "Ocultar";
+        } else {
+          panel.classList.remove("is-open");
+          panel.setAttribute("aria-hidden", "true");
+          panel.inert = true;
+          btn.setAttribute("aria-expanded", "false");
+          if (chevron) chevron.classList.remove("is-open");
+          if (hint) {
+            hint.textContent = targetId === "donations-panel" ? "Ver historial" : "Ver más compras";
+          }
+        }
+      });
+    });
   </script>
 </body>
 </html>
