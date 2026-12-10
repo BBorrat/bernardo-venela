@@ -397,38 +397,37 @@
         </div>
 
 <!-- 3 TARJETAS DE RESUMEN FINANCIERO (US$ primero · $UY calculado a tasa 40) -->
-        <div class="transparency-kpis">
-          <article class="transparency-kpi-card" data-usd="680.98">
-            <span class="kpi-label">Total Recibido (Donaciones)</span>
-            <p class="kpi-values">
-              <span class="kpi-usd">US$ 680,98</span>
-              <span class="kpi-dot" aria-hidden="true">·</span>
-              <span class="kpi-uyu">$UY 27.239,20</span>
-            </p>
-            <p class="kpi-sub">Por transferencias y colectas</p>
-          </article>
+      <div class="transparency-kpis">
+        <article class="transparency-kpi-card" data-kpi="recibido" data-usd="680.98">
+          <span class="kpi-label">Total Recibido (Donaciones)</span>
+          <p class="kpi-values">
+            <span class="kpi-usd">US$ 680,98</span>
+            <span class="kpi-dot" aria-hidden="true">·</span>
+            <span class="kpi-uyu">$UY 27.239,20</span>
+          </p>
+          <p class="kpi-sub">Por transferencias y colectas</p>
+        </article>
 
-          <article class="transparency-kpi-card" data-usd="721">
-            <span class="kpi-label">Total Gastado (Gastos comprobados)</span>
-            <p class="kpi-values">
-              <span class="kpi-usd">US$ 721</span>
-              <span class="kpi-dot" aria-hidden="true">·</span>
-              <span class="kpi-uyu">$UY 28.840</span>
-            </p>
-            <p class="kpi-sub">Comprobantes digitalizados</p>
-          </article>
+        <article class="transparency-kpi-card" data-kpi="gastado" data-uyu="6851.46">
+          <span class="kpi-label">Total Gastado (Gastos comprobados)</span>
+          <p class="kpi-values">
+            <span class="kpi-usd">US$ 721</span>
+            <span class="kpi-dot" aria-hidden="true">·</span>
+            <span class="kpi-uyu">$UY 28.840</span>
+          </p>
+          <p class="kpi-sub">Comprobantes digitalizados</p>
+        </article>
 
-          <article class="transparency-kpi-card" data-usd="171">
-            <span class="kpi-label">Saldo disponible</span>
-            <p class="kpi-values">
-              <span class="kpi-usd">US$ 171</span>
-              <span class="kpi-dot" aria-hidden="true">·</span>
-              <span class="kpi-uyu">$UY 6.840</span>
-            </p>
-            <p class="kpi-sub">Destinado a próximas medicinas y pañales</p>
-          </article>
-        </div>
-
+        <article class="transparency-kpi-card" data-kpi="saldo">
+          <span class="kpi-label">Saldo disponible</span>
+          <p class="kpi-values">
+            <span class="kpi-usd">US$ 0</span>
+            <span class="kpi-dot" aria-hidden="true">·</span>
+            <span class="kpi-uyu">$UY 0</span>
+          </p>
+          <p class="kpi-sub">Destinado a próximas medicinas y pañales</p>
+        </article>
+      </div>
         <!-- TABLAS DOBLES EXPANDIBLES: ÚLTIMAS DONACIONES Y GASTOS REALIZADOS -->
         <div class="transparency-tables-grid">
 <!-- Tarjeta izquierda expandible: Últimas Donaciones Recibidas -->
@@ -537,7 +536,7 @@
               data-transparency-target="expenses-panel"
               aria-expanded="false"
             >
-              <span class="transparency-table-title">Gastos y Compras Realizadas</span>
+              <span class="transparency-table-title">Compras Realizadas</span>
               <span class="transparency-accordion-meta">
                 <span class="transparency-accordion-hint">Ver más compras</span>
                 <span class="cat-chevron-wrap" aria-hidden="true">
@@ -555,60 +554,47 @@
                   <tr>
                     <th scope="col">Fecha</th>
                     <th scope="col">Categoría</th>
-                    <th scope="col">Descripción</th>
                     <th scope="col">Monto</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td class="col-date">15 Oct</td>
-                    <td class="col-cat">Higiene</td>
-                    <td class="col-desc">
-                      <span>Farmacia Megalabs: Ferropolin + Medicación</span>
-                    </td>
+                    <td class="col-date">06-12-26</td>
+                    <td class="col-cat">Alimentación</td>                    
                     <td class="col-expense-cell">
-                      <span class="col-amount">$U 2.150</span>
-                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                        Ver ticket #034
+                      <span class="col-amount">$UY 348.88</span>
+                      <a href="https://drive.google.com/file/d/1TH9VpU5qo9BfYfu1VBPxQwlqwsHTopWT/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket
                       </a>
                     </td>
                   </tr>
                   <tr>
-                    <td class="col-date">13 Oct</td>
-                    <td class="col-cat">Medicinas</td>
-                    <td class="col-desc">
-                      <span>Pañales Plenitud XG x3 packs (Farmacia)</span>
-                    </td>
+                    <td class="col-date">04/12/26</td>
+                    <td class="col-cat">Insumos</td>                    
                     <td class="col-expense-cell">
-                      <span class="col-amount">$U 2.890</span>
-                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                        Ver ticket #032
+                      <span class="col-amount">$UY 2.468</span>
+                      <a href="https://drive.google.com/file/d/1SaiBtNa5HBExSn6XMMWaGsOSxwPmjM1O/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket
                       </a>
                     </td>
                   </tr>
                   <tr>
-                    <td class="col-date">11 Oct</td>
+                    <td class="col-date">04/12/26</td>
                     <td class="col-cat">Alimentación</td>
-                    <td class="col-desc">
-                      <span>Alimentación dieta blanda (Supermercado)</span>
-                    </td>
                     <td class="col-expense-cell">
-                      <span class="col-amount">$U 1.420</span>
-                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                        Ver ticket #029
+                      <span class="col-amount">$UY 662,61</span>
+                      <a href="https://drive.google.com/file/d/1PsPfdBRCWhmYCUB5hLd05QrgMksJM6HA/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket
                       </a>
                     </td>
                   </tr>
                   <tr>
-                    <td class="col-date">09 Oct</td>
-                    <td class="col-cat">Higiene</td>
-                    <td class="col-desc">
-                      <span>Apósitos Seni Lady Plus x2</span>
-                    </td>
+                    <td class="col-date">03/12/2026</td>
+                    <td class="col-cat">Alimentación</td>
                     <td class="col-expense-cell">
-                      <span class="col-amount">$U 1.180</span>
-                      <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                        Ver ticket #026
+                      <span class="col-amount">$UY 191,53</span>
+                      <a href="https://drive.google.com/file/d/1BBCaI1ouh9CYz_k2JtXhF_mDz-Kj03GE/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                        Ver ticket
                       </a>
                     </td>
                   </tr>
@@ -623,28 +609,62 @@
                   <table class="transparency-table transparency-table-expenses">
                     <tbody>
                       <tr>
-                        <td class="col-date">07 Oct</td>
-                        <td class="col-cat">Alimentación</td>
-                        <td class="col-desc">
-                          <span>Leche 0 lactosa, yogur y frutas blandas</span>
-                        </td>
+                        <td class="col-date">30/11/26</td>
+                        <td class="col-cat">Medicina</td>                        
                         <td class="col-expense-cell">
-                          <span class="col-amount">$U 960</span>
-                          <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                            Ver ticket #024
+                          <span class="col-amount">$UY 440,66</span>
+                          <a href="https://drive.google.com/file/d/1toC85lXoxsWXyQdca7NlP8CANP6ePyzJ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
                           </a>
                         </td>
                       </tr>
                       <tr>
-                        <td class="col-date">04 Oct</td>
-                        <td class="col-cat">Medicinas</td>
-                        <td class="col-desc">
-                          <span>Levotiroxina + Esomeprazol (Farmacia)</span>
-                        </td>
+                        <td class="col-date">30/11/26</td>
+                        <td class="col-cat">Insumos</td>                        
                         <td class="col-expense-cell">
-                          <span class="col-amount">$U 1.540</span>
-                          <a href="TU_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer" class="ticket-badge">
-                            Ver ticket #021
+                          <span class="col-amount">$UY 117,00</span>
+                          <a href="https://drive.google.com/file/d/1gv9JRcEo-UCu6_gKExmNZC4QIkNb-FL4/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
+                          </a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-date">30/11/26</td>
+                        <td class="col-cat">Alimentación</td>                        
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$UY 398,99</span>
+                          <a href="https://drive.google.com/file/d/15z1BmD2VrvXOBy7dciVmF10IDVZO18TM/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
+                          </a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-date">28/11/26</td>
+                        <td class="col-cat">Insumos</td>                        
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$UY 1569,00</span>
+                          <a href="https://drive.google.com/file/d/1fD2HETVzUQ9QEBkHdo5BJCYknb1EyxCa/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
+                          </a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-date">28/11/26</td>
+                        <td class="col-cat">Alimentación</td>                        
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$UY 505,84</span>
+                          <a href="https://drive.google.com/file/d/1yWxzOADjxLpD3v1SFIL-_ZJA3X-MwUbM/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
+                          </a>
+                        </td>
+                      </tr>
+                      tr>
+                        <td class="col-date">17/11/26</td>
+                        <td class="col-cat">Alimentación</td>                        
+                        <td class="col-expense-cell">
+                          <span class="col-amount">$UY 118,02</span>
+                          <a href="https://drive.google.com/file/d/1WV4naPZPQg-aVpy8O-_OjzvfkuBvalUC/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ticket-badge">
+                            Ver ticket
                           </a>
                         </td>
                       </tr>
@@ -1384,32 +1404,70 @@
       targets.forEach((el) => observer.observe(el));
     }
 
-    // Cálculo automático de US$ a $UY en las tarjetas KPI de Transparencia (1 US$ = 40 $UY)
-    const TASA_CAMBIO_TRANSPARENCIA = 40;
+// Cálculo automático de KPIs en Transparencia (1 US$ = 40 $UY)
+const TASA_CAMBIO_TRANSPARENCIA = 40;
 
-    function formatAmountUY(value) {
-      const hasDecimals = Math.abs(value % 1) > 0.001;
-      return value.toLocaleString("es-UY", {
-        minimumFractionDigits: hasDecimals ? 2 : 0,
-        maximumFractionDigits: 2,
-      });
+function formatAmountUY(value) {
+  const rounded = Math.round(value * 100) / 100;
+  const hasDecimals = Math.abs(rounded % 1) > 0.001;
+  return rounded.toLocaleString("es-UY", {
+    minimumFractionDigits: hasDecimals ? 2 : 0,
+    maximumFractionDigits: 2,
+  });
+}
+
+function renderTransparencyKPIs() {
+  const recibidoCard = document.querySelector('.transparency-kpi-card[data-kpi="recibido"]');
+  const gastadoCard = document.querySelector('.transparency-kpi-card[data-kpi="gastado"]');
+  const saldoCard = document.querySelector('.transparency-kpi-card[data-kpi="saldo"]');
+
+  let recibidoUSD = 0;
+  let recibidoUYU = 0;
+
+  if (recibidoCard) {
+    const rawUsd = Number(recibidoCard.getAttribute("data-usd"));
+    const rawUyu = Number(recibidoCard.getAttribute("data-uyu"));
+
+    if (Number.isFinite(rawUsd) && recibidoCard.hasAttribute("data-usd")) {
+      recibidoUSD = rawUsd;
+      recibidoUYU = rawUsd * TASA_CAMBIO_TRANSPARENCIA;
+    } else if (Number.isFinite(rawUyu)) {
+      recibidoUYU = rawUyu;
+      recibidoUSD = rawUyu / TASA_CAMBIO_TRANSPARENCIA;
     }
 
-    function renderTransparencyKPIs() {
-      document.querySelectorAll(".transparency-kpi-card[data-usd]").forEach((card) => {
-        const usd = Number(card.getAttribute("data-usd"));
-        if (!Number.isFinite(usd)) return;
+    const usdEl = recibidoCard.querySelector(".kpi-usd");
+    const uyuEl = recibidoCard.querySelector(".kpi-uyu");
+    if (usdEl) usdEl.textContent = `US$ ${formatAmountUY(recibidoUSD)}`;
+    if (uyuEl) uyuEl.textContent = `$UY ${formatAmountUY(recibidoUYU)}`;
+  }
 
-        const uyu = usd * TASA_CAMBIO_TRANSPARENCIA;
-        const usdEl = card.querySelector(".kpi-usd");
-        const uyuEl = card.querySelector(".kpi-uyu");
+  let gastadoUYU = 0;
+  let gastadoUSD = 0;
 
-        if (usdEl) usdEl.textContent = `US$ ${formatAmountUY(usd)}`;
-        if (uyuEl) uyuEl.textContent = `$UY ${formatAmountUY(uyu)}`;
-      });
-    }
+  if (gastadoCard) {
+    const rawUyu = Number(gastadoCard.getAttribute("data-uyu"));
+    gastadoUYU = Number.isFinite(rawUyu) ? rawUyu : 0;
+    gastadoUSD = gastadoUYU / TASA_CAMBIO_TRANSPARENCIA;
 
-    renderTransparencyKPIs();
+    const usdEl = gastadoCard.querySelector(".kpi-usd");
+    const uyuEl = gastadoCard.querySelector(".kpi-uyu");
+    if (usdEl) usdEl.textContent = `US$ ${formatAmountUY(gastadoUSD)}`;
+    if (uyuEl) uyuEl.textContent = `$UY ${formatAmountUY(gastadoUYU)}`;
+  }
+
+  if (saldoCard) {
+    const saldoUYU = Math.max(0, recibidoUYU - gastadoUYU);
+    const saldoUSD = Math.max(0, recibidoUSD - gastadoUSD);
+
+    const usdEl = saldoCard.querySelector(".kpi-usd");
+    const uyuEl = saldoCard.querySelector(".kpi-uyu");
+    if (usdEl) usdEl.textContent = `US$ ${formatAmountUY(saldoUSD)}`;
+    if (uyuEl) uyuEl.textContent = `$UY ${formatAmountUY(saldoUYU)}`;
+  }
+}
+
+renderTransparencyKPIs();
 
     // Render inicial
     renderCategoryCards();
